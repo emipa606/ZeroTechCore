@@ -11,4 +11,9 @@
   <Orbital_Ling_War.label>战争物资商</Orbital_Ling_War.label>
   <!-- EN: 零子直销商 -->
   <Orbital_Ling_ZeroTech.label>零子直销商</Orbital_Ling_ZeroTech.label>
+  <!-- EN: Premium Vendor -->
+  <!-- EN: Basic Supplies Merchant -->
+  <!-- EN: Biological Research Merchant -->
+  <!-- EN: War Supplies Merchant -->
+  <!-- EN: ZeroTechCore Direct Seller -->
 </LanguageData>

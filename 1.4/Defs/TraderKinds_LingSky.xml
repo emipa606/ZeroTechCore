@@ -2,7 +2,7 @@
 <Defs>
   <TraderKindDef>
     <defName>Orbital_Ling_BaseResources</defName>
-    <label>基础物资商</label>
+    <label>Basic Supplies Merchant</label>
     <commonality>1</commonality>
     <orbital>true</orbital>
     <stockGenerators>
@@ -177,7 +177,7 @@
   </TraderKindDef>
   <TraderKindDef>
     <defName>Orbital_Ling_War</defName>
-    <label>战争物资商</label>
+    <label>War Supplies Merchant</label>
     <commonality>1</commonality>
     <orbital>true</orbital>
     <stockGenerators>
@@ -266,7 +266,7 @@
   </TraderKindDef>
   <TraderKindDef>
     <defName>Orbital_Ling_Slaves</defName>
-    <label>生物研究商</label>
+    <label>Biological Research Merchant</label>
     <commonality>1</commonality>
     <orbital>true</orbital>
     <stockGenerators>
@@ -337,7 +337,7 @@
   </TraderKindDef>
   <TraderKindDef>
     <defName>Orbital_Ling_Art</defName>
-    <label>精品销售商</label>
+    <label>Premium Vendor</label>
     <commonality>1</commonality>
     <orbital>true</orbital>
     <stockGenerators>
@@ -403,7 +403,7 @@
   </TraderKindDef>
   <TraderKindDef>
     <defName>Orbital_Ling_ZeroTech</defName>
-    <label>零子直销商</label>
+    <label>ZeroTechCore Direct Seller</label>
     <commonality>0</commonality>
     <orbital>true</orbital>
     <stockGenerators>

@@ -24,7 +24,7 @@
   </ThingDef>
   <ThingDef ParentName="AerialBombBase">
     <defName>AerialBomb20kg</defName>
-    <label>迷你空投炸弹</label>
+    <label>Mini Airdrop Bomb</label>
     <skyfaller>
       <explosionRadius>3.5</explosionRadius>
       <explosionDamageFactor>3</explosionDamageFactor>
@@ -33,7 +33,7 @@
   </ThingDef>
   <ThingDef ParentName="AerialBombBase">
     <defName>AerialBomb50kg</defName>
-    <label>小型空投炸弹</label>
+    <label>Small Airdrop Bomb</label>
     <skyfaller>
       <explosionRadius>5</explosionRadius>
       <explosionDamageFactor>5</explosionDamageFactor>
@@ -42,7 +42,7 @@
   </ThingDef>
   <ThingDef ParentName="AerialBombBase">
     <defName>AerialBomb100kg</defName>
-    <label>中型空投炸弹</label>
+    <label>Medium Airdrop Bomb</label>
     <skyfaller>
       <explosionRadius>9</explosionRadius>
       <explosionDamageFactor>12</explosionDamageFactor>
@@ -51,7 +51,7 @@
   </ThingDef>
   <ThingDef ParentName="AerialBombBase">
     <defName>AerialBombNkg</defName>
-    <label>重型空投炸弹</label>
+    <label>Heavy Airdrop Bomb</label>
     <skyfaller>
       <explosionRadius>15</explosionRadius>
       <explosionDamageFactor>20</explosionDamageFactor>

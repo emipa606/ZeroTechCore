@@ -7,8 +7,8 @@
   <!-- 一切的开始 -->
   <ResearchProjectDef>
     <defName>ZeroTechClear</defName>
-    <label>遗忘一切</label>
-    <description>从意识层面删除一切和零子有关的记忆，彻底的遗忘任何零子相关的研究。</description>
+    <label>Forget Everything</label>
+    <description>Erase all memories related to Zero-Children from the conscious mind and completely forget any research related to Zero-Children.</description>
     <tab>ZeroTech</tab>
     <baseCost>1</baseCost>
     <techLevel>Neolithic</techLevel>
@@ -27,8 +27,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBase</defName>
-    <label>零子科技逻辑</label>
-    <description>零子科技的基础技术,看上去似乎只是几个难度一般的函数问题,但出题方式极其古怪,也许需要换一种思维方式来理解\n\n解锁零子鸡尾酒瓶盖的制作\n解锁零子加工台的制作</description>
+    <label>ZeroTechCore Logic</label>
+    <description>The core technology of ZeroTechCore may seem like just a few moderately difficult function problems, but the way the questions are posed is extremely unusual—you may need to think outside the box to understand them.\n\nUnlocks the crafting of ZeroTech cocktail bottle caps\nUnlocks the crafting of the ZeroTech workbench</description>
     <tab>ZeroTech</tab>
     <baseCost>100</baseCost>
     <techLevel>Neolithic</techLevel>
@@ -43,8 +43,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseII</defName>
-    <label>零子科技逻辑II</label>
-    <description>和零子科技逻辑类似的一系列函数,但内容却更加扭曲,似乎涉及到一些神秘学的知识\n\n解锁恶魔交流事件链</description>
+    <label>ZeroTechCore Logic II</label>
+    <description>A series of functions similar in logic to ZeroTechCore, but with even more twisted content—seemingly involving some esoteric knowledge\n\nUnlocks the "Communication with Demons" event chain</description>
     <tab>ZeroTech</tab>
     <baseCost>100</baseCost>
     <techLevel>Spacer</techLevel>
@@ -58,8 +58,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseIII</defName>
-    <label>零子科技逻辑III</label>
-    <description>这项技术乍一看如同字谜一般,不过却无法找到唯一的答案,期间似乎讲述着世间万物平衡形式的理论\n解锁元素平衡事件链</description>
+    <label>ZeroTechCore Logic III</label>
+    <description>At first glance, this technology resembles a word puzzle, but there is no single correct answer; it appears to describe a theory regarding the balance of all things in the world.\nUnlock the Elemental Balance event chain</description>
     <tab>ZeroTech</tab>
     <baseCost>100</baseCost>
     <techLevel>Spacer</techLevel>
@@ -74,8 +74,8 @@
   <!-- 零子材料拓展包 -->
   <ResearchProjectDef>
     <defName>ZeroTechGel</defName>
-    <label>基础零子材料</label>
-    <description>制作一种材料,那么有什么方法既可以获得想要的东西,又不影响现有的资源呢?那就是...把垃圾变成资源!\n解锁凝胶压制器的制作,可以将其他物质转化为凝胶\n某些东西会注意到你</description>
+    <label>Base ZeroSub-Material</label>
+    <description>When crafting a material, is there a way to get what you want without affecting your existing resources? The answer is... turn trash into resources!\nUnlock the Gel Press to convert other substances into gel\nSome things will take notice of you</description>
     <tab>ZeroTech</tab>
     <baseCost>100</baseCost>
     <techLevel>Spacer</techLevel>
@@ -88,8 +88,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechAlloy</defName>
-    <label>高级零子材料</label>
-    <description>如果一种材料太弱,那就试着去除无用的部分吧\n可以对凝胶进行加工了\n某些东西会注意你</description>
+    <label>Advanced ZeroTechCore Materials</label>
+    <description>If a material is too weak, try removing the unnecessary parts.\nYou can now process the gel.\nSomething is watching you</description>
     <tab>ZeroTech</tab>
     <baseCost>500</baseCost>
     <techLevel>Spacer</techLevel>
@@ -109,8 +109,8 @@
   <!-- 毁灭信号拓展包 -->
   <ResearchProjectDef>
     <defName>ZeroTechFlareGun</defName>
-    <label>信号枪</label>
-    <description>填装了特殊弹药的信号枪,并非是引人注意,而是让什么特殊的事情发生</description>
+    <label>Signal Gun</label>
+    <description>A signal gun loaded with special ammunition—not to attract attention, but to trigger something special.</description>
     <tab>ZeroTech</tab>
     <baseCost>1000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -123,8 +123,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechFlareGunEX</defName>
-    <label>定向信号枪</label>
-    <description>随机的信号枪有时候总容易导致一些不是那么好的结果,那为什么不试试将能量波动往自己希望的方向控制呢</description>
+    <label>Directional Signal Gun</label>
+    <description>Random signal flares can sometimes lead to less-than-ideal outcomes, so why not try steering those energy fluctuations in the direction you want?</description>
     <tab>ZeroTech</tab>
     <baseCost>1500</baseCost>
     <techLevel>Spacer</techLevel>
@@ -143,8 +143,8 @@
   <!-- 奇妙食物拓展包 -->
   <ResearchProjectDef>
     <defName>ZeroTechDrugs</defName>
-    <label>零子药物</label>
-    <description>真正可怕的成瘾品,并非是让使用者在生理上无法离开,而是在使用之后,不会带来任何副作用,但心理上却完全无法放弃</description>
+    <label>ZeroTechCore Drugs</label>
+    <description>The truly terrifying addictive substances are not those that make it physically impossible for users to quit, but rather those that, while causing no physical side effects, make it psychologically impossible to give up.</description>
     <tab>ZeroTech</tab>
     <baseCost>1000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -157,8 +157,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechMeals</defName>
-    <label>零子烹饪指导</label>
-    <description>这些东西真的算是餐点嘛?我们的科学家似乎有点放飞自我了</description>
+    <label>ZeroTechCore Cooking Guide</label>
+    <description>Can these things really be considered meals? Our scientists seem to have let their imaginations run a little wild.</description>
     <tab>ZeroTech</tab>
     <baseCost>1500</baseCost>
     <techLevel>Spacer</techLevel>
@@ -178,8 +178,8 @@
   <!-- 创神计划拓展包 -->
   <ResearchProjectDef>
     <defName>ZeroTechBodyPart</defName>
-    <label>肢体改造理论</label>
-    <description>人类的肉体或许可以无限的强大,但如果想要短时间内获取强大的力量的话,也许可以尝试尝试机械改造</description>
+    <label>Theory of Limb Modification</label>
+    <description>The human body may be capable of unlimited strength, but if you want to gain immense power in a short amount of time, you might want to try mechanical augmentation.</description>
     <tab>ZeroTech</tab>
     <baseCost>1000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -192,8 +192,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechImpantMaker</defName>
-    <label>植入物制作</label>
-    <description>人类的存在是有极限的吗?既然如此,我们为什么不试试制作一个神呢</description>
+    <label>Implant Crafting</label>
+    <description>Are there limits to human existence? If so, why don’t we try creating a god?</description>
     <tab>ZeroTech</tab>
     <baseCost>1000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -213,8 +213,8 @@
   <!-- 步入黑暗拓展包 -->
   <ResearchProjectDef>
     <defName>ZeroTechAdv</defName>
-    <label>零子异论</label>
-    <description>你到底在做什么?这已经超出了科学的范畴了,停止哪些危险的事情!</description>
+    <label>ZeroTechCore</label>
+    <description>What on earth are you doing? This goes beyond the realm of science—stop doing whatever dangerous thing you’re doing!</description>
     <tab>ZeroTech</tab>
     <baseCost>1000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -229,8 +229,8 @@
   <!-- 无限能源拓展包 -->
   <ResearchProjectDef>
     <defName>ZeroTechLongRandPower</defName>
-    <label>远程电力传输</label>
-    <description>不想看到丑陋的发电机?不想走路被电缆绊倒?\n既然电也是一种能量,为什么不试试隔空传输电力呢</description>
+    <label>Long-Distance Power Transmission</label>
+    <description>Don’t want to see ugly generators? Don’t want to trip over cables while walking?\nSince electricity is a form of energy, why not try transmitting it wirelessly?</description>
     <tab>ZeroTech</tab>
     <baseCost>1000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -243,8 +243,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechThinkingPower</defName>
-    <label>思维发电</label>
-    <description>生物的思维,究竟是什么呢?不过不理解它的存在不代表我们无法利用,利用一种波吸收器吸收生物的思维,以此获得电力</description>
+    <label>Mind-Powered Electricity Generation</label>
+    <description>What exactly is a creature’s mind? However, just because we don’t understand it doesn’t mean we can’t use it. By using a wave absorber to capture a creature’s mind, we can generate electricity.</description>
     <tab>ZeroTech</tab>
     <baseCost>1500</baseCost>
     <techLevel>Spacer</techLevel>
@@ -264,8 +264,8 @@
   <!-- 基地防御拓展包 -->
   <ResearchProjectDef>
     <defName>ZeroTechDenfence</defName>
-    <label>防卫屏障与高级陷阱</label>
-    <description>如果说敌方可以利用射程优势来打击我们,那为什么不制作一种人能通过而高速物体无法通过的屏障呢?或者我们为什么不试试在敌人还未发现我们的时候就布下天罗地网,直接毁灭敌人\n\n解锁细胞屏障和分解屏障的制作\n解锁毒气陷阱和静电陷阱的制作</description>
+    <label>Defensive Barriers and Advanced Traps</label>
+    <description>If enemies can use their range advantage to attack us, why not create a barrier that humans can pass through but high-speed objects cannot? Or why not try setting up a trap to completely wipe out the enemy before they even spot us?\n\nUnlocks the crafting of Cell Barriers and Disintegration Barriers\nUnlocks the crafting of Gas Traps and Electrostatic Traps</description>
     <tab>ZeroTech</tab>
     <baseCost>1000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -278,8 +278,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechTurret</defName>
-    <label>防卫炮塔与攻击炮塔</label>
-    <description>自动武器真的那么不堪么,不!那是因为更多情况下人们无法更好的利用能量和思想的联系</description>
+    <label>Defensive Turrets and Offensive Turrets</label>
+    <description>Are automatic weapons really that bad? No! It’s just that, more often than not, people aren’t able to make better use of the connection between energy and the mind.</description>
     <tab>ZeroTech</tab>
     <baseCost>1500</baseCost>
     <techLevel>Spacer</techLevel>
@@ -299,8 +299,8 @@
   <!-- 否认过去拓展包 -->
   <ResearchProjectDef>
     <defName>ZeroTechFalsePast</defName>
-    <label>遗弃科技</label>
-    <description>这是一系列所不被绝大多数人们认同的研究,但在不为人知的地方，这些科技依然被偷偷地开发了</description>
+    <label>Abandoned Technology</label>
+    <description>This is a series of research projects that are not accepted by the vast majority of people, yet these technologies are still being secretly developed in obscure corners.</description>
     <tab>ZeroTech</tab>
     <baseCost>100</baseCost>
     <techLevel>Spacer</techLevel>
@@ -313,8 +313,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechFalsePastBionic</defName>
-    <label>套装仿生</label>
-    <description>利用仿生之间的共鸣效果，将一件件的仿生的辐射组合起来，给安装者带来极大的加成</description>
+    <label>Bionic Set</label>
+    <description>By harnessing the resonance effect between bio-mechanical units, this mod combines the radiation effects of individual bio-mechanical units to provide the installer with significant bonuses.</description>
     <tab>ZeroTech</tab>
     <baseCost>1000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -328,8 +328,8 @@
   <!-- 虚造过去拓展包 -->
   <ResearchProjectDef>
     <defName>ZeroTechTruePast</defName>
-    <label>零子往事</label>
-    <description>零子集团一些被封存的故事，不全是为了进步而进行的研究，更多的则是在试图进行毁灭。</description>
+    <label>ZeroTechCore: A Look Back</label>
+    <description>Some of ZeroTechCore’s archived stories aren’t entirely about research for the sake of progress; many are actually attempts at destruction.</description>
     <tab>ZeroTech</tab>
     <baseCost>100</baseCost>
     <techLevel>Spacer</techLevel>
@@ -342,8 +342,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechPuppetDie</defName>
-    <label>人偶葬歌</label>
-    <description>它们没有生命，只是一堆破铜烂铁而已，这是绝大多数人对机械的认知。然而，当它们开始萌生感情，开始被“自我”所驱动，那么，一切都将改变。</description>
+    <label>Doll's Funeral Song</label>
+    <description>They have no life—they’re just a pile of scrap metal. That’s how most people view machines. However, when they begin to develop emotions and are driven by a “self,” everything will change.</description>
     <tab>ZeroTech</tab>
     <baseCost>1000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -357,8 +357,8 @@
   <!-- 异端审判拓展包 -->
   <ResearchProjectDef>
     <defName>ZeroTechBaseC</defName>
-    <label>正义世界的大门</label>
-    <description>这里没有任何东西!</description>
+    <label>The Gate to the World of Justice</label>
+    <description>There's nothing here!</description>
     <tab>ZeroTech</tab>
     <baseCost>10</baseCost>
     <techLevel>Spacer</techLevel>
@@ -373,8 +373,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCI</defName>
-    <label>见欲之封印</label>
-    <description>你将会释放出什么!</description>
+    <label>The Seal of Desire</label>
+    <description>Just imagine what you’ll unleash!</description>
     <tab>ZeroTech</tab>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -386,8 +386,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCII</defName>
-    <label>听欲之封印</label>
-    <description>你将会释放出什么!</description>
+    <label>The Seal of Sensual Desire</label>
+    <description>Just imagine what you’ll unleash!</description>
     <tab>ZeroTech</tab>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -399,8 +399,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCIII</defName>
-    <label>香欲之封印</label>
-    <description>你将会释放出什么!</description>
+    <label>The Seal of Sensual Desire</label>
+    <description>Just imagine what you’ll unleash!</description>
     <tab>ZeroTech</tab>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -412,8 +412,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCIV</defName>
-    <label>味欲之封印</label>
-    <description>你将会释放出什么!</description>
+    <label>The Seal of Sensual Desire</label>
+    <description>Just imagine what you’ll unleash!</description>
     <tab>ZeroTech</tab>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -425,8 +425,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCV</defName>
-    <label>触欲之封印</label>
-    <description>你将会释放出什么!</description>
+    <label>The Seal of Desire</label>
+    <description>Just imagine what you’ll unleash!</description>
     <tab>ZeroTech</tab>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -438,8 +438,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCVI</defName>
-    <label>意欲之封印</label>
-    <description>你将会释放出什么!</description>
+    <label>The Seal of Desire</label>
+    <description>Just imagine what you’ll unleash!</description>
     <tab>ZeroTech</tab>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -451,8 +451,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCE</defName>
-    <label>虚伪之封印</label>
-    <description>打破欲望的束缚吧!</description>
+    <label>The Seal of Hypocrisy</label>
+    <description>Break free from the shackles of desire!</description>
     <tab>ZeroTech</tab>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -469,8 +469,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCEI</defName>
-    <label>狂喜之封印</label>
-    <description>你将会释放出什么!</description>
+    <label>Seal of Ecstasy</label>
+    <description>Just imagine what you’ll unleash!</description>
     <tab>ZeroTech</tab>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -482,8 +482,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCEII</defName>
-    <label>暴怒之封印</label>
-    <description>你将会释放出什么!</description>
+    <label>Seal of Rage</label>
+    <description>Just imagine what you’ll unleash!</description>
     <tab>ZeroTech</tab>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -495,8 +495,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCEIII</defName>
-    <label>悲痛之封印</label>
-    <description>你将会释放出什么!</description>
+    <label>Seal of Sorrow</label>
+    <description>Just imagine what you’ll unleash!</description>
     <tab>ZeroTech</tab>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -508,8 +508,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCEIV</defName>
-    <label>恐惧之封印</label>
-    <description>你将会释放出什么!</description>
+    <label>Seal of Fear</label>
+    <description>Just imagine what you’ll unleash!</description>
     <tab>ZeroTech</tab>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -521,8 +521,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCEV</defName>
-    <label>情爱之封印</label>
-    <description>你将会释放出什么!</description>
+    <label>The Seal of Love</label>
+    <description>Just imagine what you’ll unleash!</description>
     <tab>ZeroTech</tab>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -534,8 +534,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCEVI</defName>
-    <label>厌恶之封印</label>
-    <description>你将会释放出什么!</description>
+    <label>Seal of Loathing</label>
+    <description>Just imagine what you’ll unleash!</description>
     <tab>ZeroTech</tab>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -547,8 +547,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCEVII</defName>
-    <label>贪欲之封印</label>
-    <description>你将会释放出什么!</description>
+    <label>The Seal of Greed</label>
+    <description>Just imagine what you’ll unleash!</description>
     <tab>ZeroTech</tab>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
@@ -560,8 +560,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>ZeroTechBaseCEE</defName>
-    <label>真实之封印</label>
-    <description>你将会放出什么!</description>
+    <label>Seal of Truth</label>
+    <description>What are you going to release!</description>
     <researchMods>
       <li Class="LingGame.ReResearchAndAddBuff">
         <def>ZeroTechBaseCEE</def>

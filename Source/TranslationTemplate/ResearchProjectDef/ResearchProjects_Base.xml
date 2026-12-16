@@ -1,189 +1,189 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 零子异论 -->
-  <ZeroTechAdv.label>零子异论</ZeroTechAdv.label>
-  <!-- EN: 你到底在做什么?这已经超出了科学的范畴了,停止哪些危险的事情! -->
-  <ZeroTechAdv.description>你到底在做什么?这已经超出了科学的范畴了,停止哪些危险的事情!</ZeroTechAdv.description>
+  <!-- EN: ZeroTechCore -->
+  <ZeroTechAdv.label>ZeroTechCore</ZeroTechAdv.label>
+  <!-- EN: What on earth are you doing? This goes beyond the realm of science—stop doing whatever dangerous thing you’re doing! -->
+  <ZeroTechAdv.description>What on earth are you doing? This goes beyond the realm of science—stop doing whatever dangerous thing you’re doing!</ZeroTechAdv.description>
   <!-- EN: 你成功理解了零子的思维模式,从此新的世界在你眼前展开,某些"不存在之物"将降临这个星球,你能够幸存么 -->
   <ZeroTechAdv.discoveredLetterText>你成功理解了零子的思维模式,从此新的世界在你眼前展开,某些"不存在之物"将降临这个星球,你能够幸存么</ZeroTechAdv.discoveredLetterText>
   <!-- EN: 机关被触发 -->
   <ZeroTechAdv.discoveredLetterTitle>机关被触发</ZeroTechAdv.discoveredLetterTitle>
-  <!-- EN: 高级零子材料 -->
-  <ZeroTechAlloy.label>高级零子材料</ZeroTechAlloy.label>
-  <!-- EN: 如果一种材料太弱,那就试着去除无用的部分吧\n可以对凝胶进行加工了\n某些东西会注意你 -->
-  <ZeroTechAlloy.description>如果一种材料太弱,那就试着去除无用的部分吧
-可以对凝胶进行加工了
-某些东西会注意你</ZeroTechAlloy.description>
-  <!-- EN: 零子科技逻辑 -->
-  <ZeroTechBase.label>零子科技逻辑</ZeroTechBase.label>
-  <!-- EN: 零子科技的基础技术,看上去似乎只是几个难度一般的函数问题,但出题方式极其古怪,也许需要换一种思维方式来理解\n\n解锁零子鸡尾酒瓶盖的制作\n解锁零子加工台的制作 -->
-  <ZeroTechBase.description>零子科技的基础技术,看上去似乎只是几个难度一般的函数问题,但出题方式极其古怪,也许需要换一种思维方式来理解
+  <!-- EN: Advanced ZeroTechCore Materials -->
+  <ZeroTechAlloy.label>Advanced ZeroTechCore Materials</ZeroTechAlloy.label>
+  <!-- EN: If a material is too weak, try removing the unnecessary parts.\nYou can now process the gel.\nSomething is watching you -->
+  <ZeroTechAlloy.description>If a material is too weak, try removing the unnecessary parts.
+You can now process the gel.
+Something is watching you</ZeroTechAlloy.description>
+  <!-- EN: ZeroTechCore Logic -->
+  <ZeroTechBase.label>ZeroTechCore Logic</ZeroTechBase.label>
+  <!-- EN: The core technology of ZeroTechCore may seem like just a few moderately difficult function problems, but the way the questions are posed is extremely unusual—you may need to think outside the box to understand them.\n\nUnlocks the crafting of ZeroTech cocktail bottle caps\nUnlocks the crafting of the ZeroTech workbench -->
+  <ZeroTechBase.description>The core technology of ZeroTechCore may seem like just a few moderately difficult function problems, but the way the questions are posed is extremely unusual—you may need to think outside the box to understand them.
 
-解锁零子鸡尾酒瓶盖的制作
-解锁零子加工台的制作</ZeroTechBase.description>
+Unlocks the crafting of ZeroTech cocktail bottle caps
+Unlocks the crafting of the ZeroTech workbench</ZeroTechBase.description>
   <!-- EN: 你成功理解了零子的思维模式,从此新的世界在你眼前展开,某些"不存在之物"将降临这个星球,你能够幸存么 -->
   <ZeroTechBase.discoveredLetterText>你成功理解了零子的思维模式,从此新的世界在你眼前展开,某些"不存在之物"将降临这个星球,你能够幸存么</ZeroTechBase.discoveredLetterText>
   <!-- EN: 机关被触发 -->
   <ZeroTechBase.discoveredLetterTitle>机关被触发</ZeroTechBase.discoveredLetterTitle>
-  <!-- EN: 正义世界的大门 -->
-  <ZeroTechBaseC.label>正义世界的大门</ZeroTechBaseC.label>
-  <!-- EN: 这里没有任何东西! -->
-  <ZeroTechBaseC.description>这里没有任何东西!</ZeroTechBaseC.description>
+  <!-- EN: The Gate to the World of Justice -->
+  <ZeroTechBaseC.label>The Gate to the World of Justice</ZeroTechBaseC.label>
+  <!-- EN: There's nothing here! -->
+  <ZeroTechBaseC.description>There's nothing here!</ZeroTechBaseC.description>
   <!-- EN: 然而并没有什么卵用 -->
   <ZeroTechBaseC.discoveredLetterText>然而并没有什么卵用</ZeroTechBaseC.discoveredLetterText>
   <!-- EN: 正义世界的大门被开启了 -->
   <ZeroTechBaseC.discoveredLetterTitle>正义世界的大门被开启了</ZeroTechBaseC.discoveredLetterTitle>
-  <!-- EN: 虚伪之封印 -->
-  <ZeroTechBaseCE.label>虚伪之封印</ZeroTechBaseCE.label>
-  <!-- EN: 打破欲望的束缚吧! -->
-  <ZeroTechBaseCE.description>打破欲望的束缚吧!</ZeroTechBaseCE.description>
-  <!-- EN: 真实之封印 -->
-  <ZeroTechBaseCEE.label>真实之封印</ZeroTechBaseCEE.label>
-  <!-- EN: 你将会放出什么! -->
-  <ZeroTechBaseCEE.description>你将会放出什么!</ZeroTechBaseCEE.description>
-  <!-- EN: 狂喜之封印 -->
-  <ZeroTechBaseCEI.label>狂喜之封印</ZeroTechBaseCEI.label>
-  <!-- EN: 你将会释放出什么! -->
-  <ZeroTechBaseCEI.description>你将会释放出什么!</ZeroTechBaseCEI.description>
-  <!-- EN: 暴怒之封印 -->
-  <ZeroTechBaseCEII.label>暴怒之封印</ZeroTechBaseCEII.label>
-  <!-- EN: 你将会释放出什么! -->
-  <ZeroTechBaseCEII.description>你将会释放出什么!</ZeroTechBaseCEII.description>
-  <!-- EN: 悲痛之封印 -->
-  <ZeroTechBaseCEIII.label>悲痛之封印</ZeroTechBaseCEIII.label>
-  <!-- EN: 你将会释放出什么! -->
-  <ZeroTechBaseCEIII.description>你将会释放出什么!</ZeroTechBaseCEIII.description>
-  <!-- EN: 恐惧之封印 -->
-  <ZeroTechBaseCEIV.label>恐惧之封印</ZeroTechBaseCEIV.label>
-  <!-- EN: 你将会释放出什么! -->
-  <ZeroTechBaseCEIV.description>你将会释放出什么!</ZeroTechBaseCEIV.description>
-  <!-- EN: 情爱之封印 -->
-  <ZeroTechBaseCEV.label>情爱之封印</ZeroTechBaseCEV.label>
-  <!-- EN: 你将会释放出什么! -->
-  <ZeroTechBaseCEV.description>你将会释放出什么!</ZeroTechBaseCEV.description>
-  <!-- EN: 厌恶之封印 -->
-  <ZeroTechBaseCEVI.label>厌恶之封印</ZeroTechBaseCEVI.label>
-  <!-- EN: 你将会释放出什么! -->
-  <ZeroTechBaseCEVI.description>你将会释放出什么!</ZeroTechBaseCEVI.description>
-  <!-- EN: 贪欲之封印 -->
-  <ZeroTechBaseCEVII.label>贪欲之封印</ZeroTechBaseCEVII.label>
-  <!-- EN: 你将会释放出什么! -->
-  <ZeroTechBaseCEVII.description>你将会释放出什么!</ZeroTechBaseCEVII.description>
-  <!-- EN: 见欲之封印 -->
-  <ZeroTechBaseCI.label>见欲之封印</ZeroTechBaseCI.label>
-  <!-- EN: 你将会释放出什么! -->
-  <ZeroTechBaseCI.description>你将会释放出什么!</ZeroTechBaseCI.description>
-  <!-- EN: 听欲之封印 -->
-  <ZeroTechBaseCII.label>听欲之封印</ZeroTechBaseCII.label>
-  <!-- EN: 你将会释放出什么! -->
-  <ZeroTechBaseCII.description>你将会释放出什么!</ZeroTechBaseCII.description>
-  <!-- EN: 香欲之封印 -->
-  <ZeroTechBaseCIII.label>香欲之封印</ZeroTechBaseCIII.label>
-  <!-- EN: 你将会释放出什么! -->
-  <ZeroTechBaseCIII.description>你将会释放出什么!</ZeroTechBaseCIII.description>
-  <!-- EN: 味欲之封印 -->
-  <ZeroTechBaseCIV.label>味欲之封印</ZeroTechBaseCIV.label>
-  <!-- EN: 你将会释放出什么! -->
-  <ZeroTechBaseCIV.description>你将会释放出什么!</ZeroTechBaseCIV.description>
-  <!-- EN: 触欲之封印 -->
-  <ZeroTechBaseCV.label>触欲之封印</ZeroTechBaseCV.label>
-  <!-- EN: 你将会释放出什么! -->
-  <ZeroTechBaseCV.description>你将会释放出什么!</ZeroTechBaseCV.description>
-  <!-- EN: 意欲之封印 -->
-  <ZeroTechBaseCVI.label>意欲之封印</ZeroTechBaseCVI.label>
-  <!-- EN: 你将会释放出什么! -->
-  <ZeroTechBaseCVI.description>你将会释放出什么!</ZeroTechBaseCVI.description>
-  <!-- EN: 零子科技逻辑II -->
-  <ZeroTechBaseII.label>零子科技逻辑II</ZeroTechBaseII.label>
-  <!-- EN: 和零子科技逻辑类似的一系列函数,但内容却更加扭曲,似乎涉及到一些神秘学的知识\n\n解锁恶魔交流事件链 -->
-  <ZeroTechBaseII.description>和零子科技逻辑类似的一系列函数,但内容却更加扭曲,似乎涉及到一些神秘学的知识
+  <!-- EN: The Seal of Hypocrisy -->
+  <ZeroTechBaseCE.label>The Seal of Hypocrisy</ZeroTechBaseCE.label>
+  <!-- EN: Break free from the shackles of desire! -->
+  <ZeroTechBaseCE.description>Break free from the shackles of desire!</ZeroTechBaseCE.description>
+  <!-- EN: Seal of Truth -->
+  <ZeroTechBaseCEE.label>Seal of Truth</ZeroTechBaseCEE.label>
+  <!-- EN: What are you going to release! -->
+  <ZeroTechBaseCEE.description>What are you going to release!</ZeroTechBaseCEE.description>
+  <!-- EN: Seal of Ecstasy -->
+  <ZeroTechBaseCEI.label>Seal of Ecstasy</ZeroTechBaseCEI.label>
+  <!-- EN: Just imagine what you’ll unleash! -->
+  <ZeroTechBaseCEI.description>Just imagine what you’ll unleash!</ZeroTechBaseCEI.description>
+  <!-- EN: Seal of Rage -->
+  <ZeroTechBaseCEII.label>Seal of Rage</ZeroTechBaseCEII.label>
+  <!-- EN: Just imagine what you’ll unleash! -->
+  <ZeroTechBaseCEII.description>Just imagine what you’ll unleash!</ZeroTechBaseCEII.description>
+  <!-- EN: Seal of Sorrow -->
+  <ZeroTechBaseCEIII.label>Seal of Sorrow</ZeroTechBaseCEIII.label>
+  <!-- EN: Just imagine what you’ll unleash! -->
+  <ZeroTechBaseCEIII.description>Just imagine what you’ll unleash!</ZeroTechBaseCEIII.description>
+  <!-- EN: Seal of Fear -->
+  <ZeroTechBaseCEIV.label>Seal of Fear</ZeroTechBaseCEIV.label>
+  <!-- EN: Just imagine what you’ll unleash! -->
+  <ZeroTechBaseCEIV.description>Just imagine what you’ll unleash!</ZeroTechBaseCEIV.description>
+  <!-- EN: The Seal of Love -->
+  <ZeroTechBaseCEV.label>The Seal of Love</ZeroTechBaseCEV.label>
+  <!-- EN: Just imagine what you’ll unleash! -->
+  <ZeroTechBaseCEV.description>Just imagine what you’ll unleash!</ZeroTechBaseCEV.description>
+  <!-- EN: Seal of Loathing -->
+  <ZeroTechBaseCEVI.label>Seal of Loathing</ZeroTechBaseCEVI.label>
+  <!-- EN: Just imagine what you’ll unleash! -->
+  <ZeroTechBaseCEVI.description>Just imagine what you’ll unleash!</ZeroTechBaseCEVI.description>
+  <!-- EN: The Seal of Greed -->
+  <ZeroTechBaseCEVII.label>The Seal of Greed</ZeroTechBaseCEVII.label>
+  <!-- EN: Just imagine what you’ll unleash! -->
+  <ZeroTechBaseCEVII.description>Just imagine what you’ll unleash!</ZeroTechBaseCEVII.description>
+  <!-- EN: The Seal of Desire -->
+  <ZeroTechBaseCI.label>The Seal of Desire</ZeroTechBaseCI.label>
+  <!-- EN: Just imagine what you’ll unleash! -->
+  <ZeroTechBaseCI.description>Just imagine what you’ll unleash!</ZeroTechBaseCI.description>
+  <!-- EN: The Seal of Sensual Desire -->
+  <ZeroTechBaseCII.label>The Seal of Sensual Desire</ZeroTechBaseCII.label>
+  <!-- EN: Just imagine what you’ll unleash! -->
+  <ZeroTechBaseCII.description>Just imagine what you’ll unleash!</ZeroTechBaseCII.description>
+  <!-- EN: The Seal of Sensual Desire -->
+  <ZeroTechBaseCIII.label>The Seal of Sensual Desire</ZeroTechBaseCIII.label>
+  <!-- EN: Just imagine what you’ll unleash! -->
+  <ZeroTechBaseCIII.description>Just imagine what you’ll unleash!</ZeroTechBaseCIII.description>
+  <!-- EN: The Seal of Sensual Desire -->
+  <ZeroTechBaseCIV.label>The Seal of Sensual Desire</ZeroTechBaseCIV.label>
+  <!-- EN: Just imagine what you’ll unleash! -->
+  <ZeroTechBaseCIV.description>Just imagine what you’ll unleash!</ZeroTechBaseCIV.description>
+  <!-- EN: The Seal of Desire -->
+  <ZeroTechBaseCV.label>The Seal of Desire</ZeroTechBaseCV.label>
+  <!-- EN: Just imagine what you’ll unleash! -->
+  <ZeroTechBaseCV.description>Just imagine what you’ll unleash!</ZeroTechBaseCV.description>
+  <!-- EN: The Seal of Desire -->
+  <ZeroTechBaseCVI.label>The Seal of Desire</ZeroTechBaseCVI.label>
+  <!-- EN: Just imagine what you’ll unleash! -->
+  <ZeroTechBaseCVI.description>Just imagine what you’ll unleash!</ZeroTechBaseCVI.description>
+  <!-- EN: ZeroTechCore Logic II -->
+  <ZeroTechBaseII.label>ZeroTechCore Logic II</ZeroTechBaseII.label>
+  <!-- EN: A series of functions similar in logic to ZeroTechCore, but with even more twisted content—seemingly involving some esoteric knowledge\n\nUnlocks the "Communication with Demons" event chain -->
+  <ZeroTechBaseII.description>A series of functions similar in logic to ZeroTechCore, but with even more twisted content—seemingly involving some esoteric knowledge
 
-解锁恶魔交流事件链</ZeroTechBaseII.description>
+Unlocks the "Communication with Demons" event chain</ZeroTechBaseII.description>
   <!-- EN: 一双巨大的眼睛在你的殖民地上空睁开,当你集中精神再次观察的时候却什么都没看到,似乎有什么东西将要降临 -->
   <ZeroTechBaseII.discoveredLetterText>一双巨大的眼睛在你的殖民地上空睁开,当你集中精神再次观察的时候却什么都没看到,似乎有什么东西将要降临</ZeroTechBaseII.discoveredLetterText>
   <!-- EN: 你正被注视 -->
   <ZeroTechBaseII.discoveredLetterTitle>你正被注视</ZeroTechBaseII.discoveredLetterTitle>
-  <!-- EN: 零子科技逻辑III -->
-  <ZeroTechBaseIII.label>零子科技逻辑III</ZeroTechBaseIII.label>
-  <!-- EN: 这项技术乍一看如同字谜一般,不过却无法找到唯一的答案,期间似乎讲述着世间万物平衡形式的理论\n解锁元素平衡事件链 -->
-  <ZeroTechBaseIII.description>这项技术乍一看如同字谜一般,不过却无法找到唯一的答案,期间似乎讲述着世间万物平衡形式的理论
-解锁元素平衡事件链</ZeroTechBaseIII.description>
+  <!-- EN: ZeroTechCore Logic III -->
+  <ZeroTechBaseIII.label>ZeroTechCore Logic III</ZeroTechBaseIII.label>
+  <!-- EN: At first glance, this technology resembles a word puzzle, but there is no single correct answer; it appears to describe a theory regarding the balance of all things in the world.\nUnlock the Elemental Balance event chain -->
+  <ZeroTechBaseIII.description>At first glance, this technology resembles a word puzzle, but there is no single correct answer; it appears to describe a theory regarding the balance of all things in the world.
+Unlock the Elemental Balance event chain</ZeroTechBaseIII.description>
   <!-- EN: 你开始感受到身边的什么存在,你无法去影响它们,但能够感到它们的实际存在 -->
   <ZeroTechBaseIII.discoveredLetterText>你开始感受到身边的什么存在,你无法去影响它们,但能够感到它们的实际存在</ZeroTechBaseIII.discoveredLetterText>
   <!-- EN: 元素悄然涌动 -->
   <ZeroTechBaseIII.discoveredLetterTitle>元素悄然涌动</ZeroTechBaseIII.discoveredLetterTitle>
-  <!-- EN: 肢体改造理论 -->
-  <ZeroTechBodyPart.label>肢体改造理论</ZeroTechBodyPart.label>
-  <!-- EN: 人类的肉体或许可以无限的强大,但如果想要短时间内获取强大的力量的话,也许可以尝试尝试机械改造 -->
-  <ZeroTechBodyPart.description>人类的肉体或许可以无限的强大,但如果想要短时间内获取强大的力量的话,也许可以尝试尝试机械改造</ZeroTechBodyPart.description>
-  <!-- EN: 遗忘一切 -->
-  <ZeroTechClear.label>遗忘一切</ZeroTechClear.label>
-  <!-- EN: 从意识层面删除一切和零子有关的记忆，彻底的遗忘任何零子相关的研究。 -->
-  <ZeroTechClear.description>从意识层面删除一切和零子有关的记忆，彻底的遗忘任何零子相关的研究。</ZeroTechClear.description>
+  <!-- EN: Theory of Limb Modification -->
+  <ZeroTechBodyPart.label>Theory of Limb Modification</ZeroTechBodyPart.label>
+  <!-- EN: The human body may be capable of unlimited strength, but if you want to gain immense power in a short amount of time, you might want to try mechanical augmentation. -->
+  <ZeroTechBodyPart.description>The human body may be capable of unlimited strength, but if you want to gain immense power in a short amount of time, you might want to try mechanical augmentation.</ZeroTechBodyPart.description>
+  <!-- EN: Forget Everything -->
+  <ZeroTechClear.label>Forget Everything</ZeroTechClear.label>
+  <!-- EN: Erase all memories related to Zero-Children from the conscious mind and completely forget any research related to Zero-Children. -->
+  <ZeroTechClear.description>Erase all memories related to Zero-Children from the conscious mind and completely forget any research related to Zero-Children.</ZeroTechClear.description>
   <!-- EN: 你遗忘了一切和零子所相关的科技。 -->
   <ZeroTechClear.discoveredLetterText>你遗忘了一切和零子所相关的科技。</ZeroTechClear.discoveredLetterText>
   <!-- EN: 记忆删除 -->
   <ZeroTechClear.discoveredLetterTitle>记忆删除</ZeroTechClear.discoveredLetterTitle>
-  <!-- EN: 防卫屏障与高级陷阱 -->
-  <ZeroTechDenfence.label>防卫屏障与高级陷阱</ZeroTechDenfence.label>
-  <!-- EN: 如果说敌方可以利用射程优势来打击我们,那为什么不制作一种人能通过而高速物体无法通过的屏障呢?或者我们为什么不试试在敌人还未发现我们的时候就布下天罗地网,直接毁灭敌人\n\n解锁细胞屏障和分解屏障的制作\n解锁毒气陷阱和静电陷阱的制作 -->
-  <ZeroTechDenfence.description>如果说敌方可以利用射程优势来打击我们,那为什么不制作一种人能通过而高速物体无法通过的屏障呢?或者我们为什么不试试在敌人还未发现我们的时候就布下天罗地网,直接毁灭敌人
+  <!-- EN: Defensive Barriers and Advanced Traps -->
+  <ZeroTechDenfence.label>Defensive Barriers and Advanced Traps</ZeroTechDenfence.label>
+  <!-- EN: If enemies can use their range advantage to attack us, why not create a barrier that humans can pass through but high-speed objects cannot? Or why not try setting up a trap to completely wipe out the enemy before they even spot us?\n\nUnlocks the crafting of Cell Barriers and Disintegration Barriers\nUnlocks the crafting of Gas Traps and Electrostatic Traps -->
+  <ZeroTechDenfence.description>If enemies can use their range advantage to attack us, why not create a barrier that humans can pass through but high-speed objects cannot? Or why not try setting up a trap to completely wipe out the enemy before they even spot us?
 
-解锁细胞屏障和分解屏障的制作
-解锁毒气陷阱和静电陷阱的制作</ZeroTechDenfence.description>
-  <!-- EN: 零子药物 -->
-  <ZeroTechDrugs.label>零子药物</ZeroTechDrugs.label>
-  <!-- EN: 真正可怕的成瘾品,并非是让使用者在生理上无法离开,而是在使用之后,不会带来任何副作用,但心理上却完全无法放弃 -->
-  <ZeroTechDrugs.description>真正可怕的成瘾品,并非是让使用者在生理上无法离开,而是在使用之后,不会带来任何副作用,但心理上却完全无法放弃</ZeroTechDrugs.description>
-  <!-- EN: 遗弃科技 -->
-  <ZeroTechFalsePast.label>遗弃科技</ZeroTechFalsePast.label>
-  <!-- EN: 这是一系列所不被绝大多数人们认同的研究,但在不为人知的地方，这些科技依然被偷偷地开发了 -->
-  <ZeroTechFalsePast.description>这是一系列所不被绝大多数人们认同的研究,但在不为人知的地方，这些科技依然被偷偷地开发了</ZeroTechFalsePast.description>
-  <!-- EN: 套装仿生 -->
-  <ZeroTechFalsePastBionic.label>套装仿生</ZeroTechFalsePastBionic.label>
-  <!-- EN: 利用仿生之间的共鸣效果，将一件件的仿生的辐射组合起来，给安装者带来极大的加成 -->
-  <ZeroTechFalsePastBionic.description>利用仿生之间的共鸣效果，将一件件的仿生的辐射组合起来，给安装者带来极大的加成</ZeroTechFalsePastBionic.description>
-  <!-- EN: 信号枪 -->
-  <ZeroTechFlareGun.label>信号枪</ZeroTechFlareGun.label>
-  <!-- EN: 填装了特殊弹药的信号枪,并非是引人注意,而是让什么特殊的事情发生 -->
-  <ZeroTechFlareGun.description>填装了特殊弹药的信号枪,并非是引人注意,而是让什么特殊的事情发生</ZeroTechFlareGun.description>
-  <!-- EN: 定向信号枪 -->
-  <ZeroTechFlareGunEX.label>定向信号枪</ZeroTechFlareGunEX.label>
-  <!-- EN: 随机的信号枪有时候总容易导致一些不是那么好的结果,那为什么不试试将能量波动往自己希望的方向控制呢 -->
-  <ZeroTechFlareGunEX.description>随机的信号枪有时候总容易导致一些不是那么好的结果,那为什么不试试将能量波动往自己希望的方向控制呢</ZeroTechFlareGunEX.description>
-  <!-- EN: 基础零子材料 -->
-  <ZeroTechGel.label>基础零子材料</ZeroTechGel.label>
-  <!-- EN: 制作一种材料,那么有什么方法既可以获得想要的东西,又不影响现有的资源呢?那就是...把垃圾变成资源!\n解锁凝胶压制器的制作,可以将其他物质转化为凝胶\n某些东西会注意到你 -->
-  <ZeroTechGel.description>制作一种材料,那么有什么方法既可以获得想要的东西,又不影响现有的资源呢?那就是...把垃圾变成资源!
-解锁凝胶压制器的制作,可以将其他物质转化为凝胶
-某些东西会注意到你</ZeroTechGel.description>
-  <!-- EN: 植入物制作 -->
-  <ZeroTechImpantMaker.label>植入物制作</ZeroTechImpantMaker.label>
-  <!-- EN: 人类的存在是有极限的吗?既然如此,我们为什么不试试制作一个神呢 -->
-  <ZeroTechImpantMaker.description>人类的存在是有极限的吗?既然如此,我们为什么不试试制作一个神呢</ZeroTechImpantMaker.description>
-  <!-- EN: 远程电力传输 -->
-  <ZeroTechLongRandPower.label>远程电力传输</ZeroTechLongRandPower.label>
-  <!-- EN: 不想看到丑陋的发电机?不想走路被电缆绊倒?\n既然电也是一种能量,为什么不试试隔空传输电力呢 -->
-  <ZeroTechLongRandPower.description>不想看到丑陋的发电机?不想走路被电缆绊倒?
-既然电也是一种能量,为什么不试试隔空传输电力呢</ZeroTechLongRandPower.description>
-  <!-- EN: 零子烹饪指导 -->
-  <ZeroTechMeals.label>零子烹饪指导</ZeroTechMeals.label>
-  <!-- EN: 这些东西真的算是餐点嘛?我们的科学家似乎有点放飞自我了 -->
-  <ZeroTechMeals.description>这些东西真的算是餐点嘛?我们的科学家似乎有点放飞自我了</ZeroTechMeals.description>
-  <!-- EN: 人偶葬歌 -->
-  <ZeroTechPuppetDie.label>人偶葬歌</ZeroTechPuppetDie.label>
-  <!-- EN: 它们没有生命，只是一堆破铜烂铁而已，这是绝大多数人对机械的认知。然而，当它们开始萌生感情，开始被“自我”所驱动，那么，一切都将改变。 -->
-  <ZeroTechPuppetDie.description>它们没有生命，只是一堆破铜烂铁而已，这是绝大多数人对机械的认知。然而，当它们开始萌生感情，开始被“自我”所驱动，那么，一切都将改变。</ZeroTechPuppetDie.description>
-  <!-- EN: 思维发电 -->
-  <ZeroTechThinkingPower.label>思维发电</ZeroTechThinkingPower.label>
-  <!-- EN: 生物的思维,究竟是什么呢?不过不理解它的存在不代表我们无法利用,利用一种波吸收器吸收生物的思维,以此获得电力 -->
-  <ZeroTechThinkingPower.description>生物的思维,究竟是什么呢?不过不理解它的存在不代表我们无法利用,利用一种波吸收器吸收生物的思维,以此获得电力</ZeroTechThinkingPower.description>
-  <!-- EN: 零子往事 -->
-  <ZeroTechTruePast.label>零子往事</ZeroTechTruePast.label>
-  <!-- EN: 零子集团一些被封存的故事，不全是为了进步而进行的研究，更多的则是在试图进行毁灭。 -->
-  <ZeroTechTruePast.description>零子集团一些被封存的故事，不全是为了进步而进行的研究，更多的则是在试图进行毁灭。</ZeroTechTruePast.description>
-  <!-- EN: 防卫炮塔与攻击炮塔 -->
-  <ZeroTechTurret.label>防卫炮塔与攻击炮塔</ZeroTechTurret.label>
-  <!-- EN: 自动武器真的那么不堪么,不!那是因为更多情况下人们无法更好的利用能量和思想的联系 -->
-  <ZeroTechTurret.description>自动武器真的那么不堪么,不!那是因为更多情况下人们无法更好的利用能量和思想的联系</ZeroTechTurret.description>
+Unlocks the crafting of Cell Barriers and Disintegration Barriers
+Unlocks the crafting of Gas Traps and Electrostatic Traps</ZeroTechDenfence.description>
+  <!-- EN: ZeroTechCore Drugs -->
+  <ZeroTechDrugs.label>ZeroTechCore Drugs</ZeroTechDrugs.label>
+  <!-- EN: The truly terrifying addictive substances are not those that make it physically impossible for users to quit, but rather those that, while causing no physical side effects, make it psychologically impossible to give up. -->
+  <ZeroTechDrugs.description>The truly terrifying addictive substances are not those that make it physically impossible for users to quit, but rather those that, while causing no physical side effects, make it psychologically impossible to give up.</ZeroTechDrugs.description>
+  <!-- EN: Abandoned Technology -->
+  <ZeroTechFalsePast.label>Abandoned Technology</ZeroTechFalsePast.label>
+  <!-- EN: This is a series of research projects that are not accepted by the vast majority of people, yet these technologies are still being secretly developed in obscure corners. -->
+  <ZeroTechFalsePast.description>This is a series of research projects that are not accepted by the vast majority of people, yet these technologies are still being secretly developed in obscure corners.</ZeroTechFalsePast.description>
+  <!-- EN: Bionic Set -->
+  <ZeroTechFalsePastBionic.label>Bionic Set</ZeroTechFalsePastBionic.label>
+  <!-- EN: By harnessing the resonance effect between bio-mechanical units, this mod combines the radiation effects of individual bio-mechanical units to provide the installer with significant bonuses. -->
+  <ZeroTechFalsePastBionic.description>By harnessing the resonance effect between bio-mechanical units, this mod combines the radiation effects of individual bio-mechanical units to provide the installer with significant bonuses.</ZeroTechFalsePastBionic.description>
+  <!-- EN: Signal Gun -->
+  <ZeroTechFlareGun.label>Signal Gun</ZeroTechFlareGun.label>
+  <!-- EN: A signal gun loaded with special ammunition—not to attract attention, but to trigger something special. -->
+  <ZeroTechFlareGun.description>A signal gun loaded with special ammunition—not to attract attention, but to trigger something special.</ZeroTechFlareGun.description>
+  <!-- EN: Directional Signal Gun -->
+  <ZeroTechFlareGunEX.label>Directional Signal Gun</ZeroTechFlareGunEX.label>
+  <!-- EN: Random signal flares can sometimes lead to less-than-ideal outcomes, so why not try steering those energy fluctuations in the direction you want? -->
+  <ZeroTechFlareGunEX.description>Random signal flares can sometimes lead to less-than-ideal outcomes, so why not try steering those energy fluctuations in the direction you want?</ZeroTechFlareGunEX.description>
+  <!-- EN: Base ZeroSub-Material -->
+  <ZeroTechGel.label>Base ZeroSub-Material</ZeroTechGel.label>
+  <!-- EN: When crafting a material, is there a way to get what you want without affecting your existing resources? The answer is... turn trash into resources!\nUnlock the Gel Press to convert other substances into gel\nSome things will take notice of you -->
+  <ZeroTechGel.description>When crafting a material, is there a way to get what you want without affecting your existing resources? The answer is... turn trash into resources!
+Unlock the Gel Press to convert other substances into gel
+Some things will take notice of you</ZeroTechGel.description>
+  <!-- EN: Implant Crafting -->
+  <ZeroTechImpantMaker.label>Implant Crafting</ZeroTechImpantMaker.label>
+  <!-- EN: Are there limits to human existence? If so, why don’t we try creating a god? -->
+  <ZeroTechImpantMaker.description>Are there limits to human existence? If so, why don’t we try creating a god?</ZeroTechImpantMaker.description>
+  <!-- EN: Long-Distance Power Transmission -->
+  <ZeroTechLongRandPower.label>Long-Distance Power Transmission</ZeroTechLongRandPower.label>
+  <!-- EN: Don’t want to see ugly generators? Don’t want to trip over cables while walking?\nSince electricity is a form of energy, why not try transmitting it wirelessly? -->
+  <ZeroTechLongRandPower.description>Don’t want to see ugly generators? Don’t want to trip over cables while walking?
+Since electricity is a form of energy, why not try transmitting it wirelessly?</ZeroTechLongRandPower.description>
+  <!-- EN: ZeroTechCore Cooking Guide -->
+  <ZeroTechMeals.label>ZeroTechCore Cooking Guide</ZeroTechMeals.label>
+  <!-- EN: Can these things really be considered meals? Our scientists seem to have let their imaginations run a little wild. -->
+  <ZeroTechMeals.description>Can these things really be considered meals? Our scientists seem to have let their imaginations run a little wild.</ZeroTechMeals.description>
+  <!-- EN: Doll's Funeral Song -->
+  <ZeroTechPuppetDie.label>Doll's Funeral Song</ZeroTechPuppetDie.label>
+  <!-- EN: They have no life—they’re just a pile of scrap metal. That’s how most people view machines. However, when they begin to develop emotions and are driven by a “self,” everything will change. -->
+  <ZeroTechPuppetDie.description>They have no life—they’re just a pile of scrap metal. That’s how most people view machines. However, when they begin to develop emotions and are driven by a “self,” everything will change.</ZeroTechPuppetDie.description>
+  <!-- EN: Mind-Powered Electricity Generation -->
+  <ZeroTechThinkingPower.label>Mind-Powered Electricity Generation</ZeroTechThinkingPower.label>
+  <!-- EN: What exactly is a creature’s mind? However, just because we don’t understand it doesn’t mean we can’t use it. By using a wave absorber to capture a creature’s mind, we can generate electricity. -->
+  <ZeroTechThinkingPower.description>What exactly is a creature’s mind? However, just because we don’t understand it doesn’t mean we can’t use it. By using a wave absorber to capture a creature’s mind, we can generate electricity.</ZeroTechThinkingPower.description>
+  <!-- EN: ZeroTechCore: A Look Back -->
+  <ZeroTechTruePast.label>ZeroTechCore: A Look Back</ZeroTechTruePast.label>
+  <!-- EN: Some of ZeroTechCore’s archived stories aren’t entirely about research for the sake of progress; many are actually attempts at destruction. -->
+  <ZeroTechTruePast.description>Some of ZeroTechCore’s archived stories aren’t entirely about research for the sake of progress; many are actually attempts at destruction.</ZeroTechTruePast.description>
+  <!-- EN: Defensive Turrets and Offensive Turrets -->
+  <ZeroTechTurret.label>Defensive Turrets and Offensive Turrets</ZeroTechTurret.label>
+  <!-- EN: Are automatic weapons really that bad? No! It’s just that, more often than not, people aren’t able to make better use of the connection between energy and the mind. -->
+  <ZeroTechTurret.description>Are automatic weapons really that bad? No! It’s just that, more often than not, people aren’t able to make better use of the connection between energy and the mind.</ZeroTechTurret.description>
 </LanguageData>

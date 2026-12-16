@@ -45,8 +45,8 @@
   </TerrainDef>
   <TerrainDef ParentName="LingGelFloor">
     <defName>LingGelFloor_Normal</defName>
-    <label>凝胶地板</label>
-    <description>凝胶地板的常规形态,干净整洁,有着不错的美观性和合适的成本.</description>
+    <label>Gel Floor</label>
+    <description>The standard form of gel flooring is clean and tidy, offering good aesthetics and reasonable cost.</description>
     <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
     <statBases>
       <Beauty>1</Beauty>
@@ -58,8 +58,8 @@
   </TerrainDef>
   <TerrainDef ParentName="LingGelFloor">
     <defName>LingGelFloor_Wood</defName>
-    <label>木纹凝胶地板</label>
-    <description>雕刻成木头纹路的凝胶地板,更有家庭的气息,很适合铺设在一家人生活的地方.</description>
+    <label>Wood-Grain Gel Flooring</label>
+    <description>Gel flooring carved to resemble wood grain creates a cozier, more home-like atmosphere, making it ideal for areas where a family lives.</description>
     <texturePath>Terrain/Surfaces/WoodFloor</texturePath>
     <statBases>
       <Beauty>1</Beauty>
@@ -71,8 +71,8 @@
   </TerrainDef>
   <TerrainDef ParentName="LingGelFloor">
     <defName>LingGelFloor_Rough</defName>
-    <label>粗磨凝胶地板</label>
-    <description>粗糙堆砌而成凝胶地板,看上去显得有些许杂乱?比较适合室外,落在上面的雪会自动消融,铺设起来较为方便.</description>
+    <label>Coarsely Ground Gel Flooring</label>
+    <description>Gel flooring, roughly pieced together—does it look a bit messy? It’s best suited for outdoor use; snow that falls on it will automatically melt, and it’s relatively easy to install.</description>
     <texturePath>Terrain/Surfaces/Flagstone</texturePath>
     <statBases>
       <Beauty>1</Beauty>
@@ -86,8 +86,8 @@
   </TerrainDef>
   <TerrainDef ParentName="LingGelFloor">
     <defName>LingGelFloor_Smooth</defName>
-    <label>打磨凝胶地板</label>
-    <description>精细打磨压制而成的凝胶地板,看起来如同冰块一般.有着非常高的美观性,而且不容易留下垃圾,铺设起来非常麻烦.</description>
+    <label>Polished Gel Flooring</label>
+    <description>These gel floors are finely polished and compressed, giving them an icy appearance. They are highly aesthetic and resistant to debris, but they are very difficult to install.</description>
     <texturePath>Terrain/Surfaces/SmoothStone</texturePath>
     <statBases>
       <Beauty>4</Beauty>
@@ -103,8 +103,8 @@
   </TerrainDef>
   <TerrainDef ParentName="LingGelFloor">
     <defName>LingGelFloor_Brick</defName>
-    <label>砖型凝胶地板</label>
-    <description>切成小块拼凑而成凝胶地板,看起来似乎能吃的样子?有着很不错的美观性,但铺设起来较为麻烦.</description>
+    <label>Brick-shaped gel floor</label>
+    <description>Gel flooring made from small pieces pieced together—doesn’t it look good enough to eat? It’s quite aesthetically pleasing, but it’s a bit of a hassle to install.</description>
     <texturePath>Terrain/Surfaces/TileStone</texturePath>
     <statBases>
       <Beauty>3</Beauty>
@@ -117,8 +117,8 @@
   </TerrainDef>
   <TerrainDef ParentName="LingGelFloor">
     <defName>LingGelFloor_Fine</defName>
-    <label>精致凝胶地板</label>
-    <description>看不出来但就是很精致的精致凝胶地板,似乎执着于贵族游戏的人很喜欢?看起来非常美观,但铺设起来非常麻烦.</description>
+    <label>Exquisite Gel Flooring</label>
+    <description>It’s hard to tell at a glance, but the Exquisite Gel Flooring is truly exquisite—apparently, it’s a favorite among players who are into the “aristocratic” style of gameplay? It looks absolutely stunning, but it’s a real hassle to install.</description>
     <texturePath>Terrain/Surfaces/TileStoneFine</texturePath>
     <tags>
       <li>FineFloor</li>
@@ -134,8 +134,8 @@
   </TerrainDef>
   <TerrainDef ParentName="LingGelFloor">
     <defName>LingGelFloor_Carpet</defName>
-    <label>花纹凝胶地板</label>
-    <description>雕刻了非常漂亮花纹的精致凝胶地板,似乎执着于贵族游戏的人很喜欢?看起来非常美观,但铺设起来非常麻烦.</description>
+    <label>Patterned Gel Flooring</label>
+    <description>Exquisitely crafted gel flooring with beautiful engraved patterns—it seems to be a favorite among those obsessed with the "Noble Game"? It looks stunning, but it’s a real hassle to install.</description>
     <texturePath>Terrain/Surfaces/CarpetFine</texturePath>
     <tags>
       <li>FineFloor</li>
@@ -151,8 +151,8 @@
   </TerrainDef>
   <TerrainDef ParentName="LingGelFloor">
     <defName>LingGelFloor_Water</defName>
-    <label>水纹凝胶地板</label>
-    <description>凝胶地板的水波形态,如同能够随风摇摆一般,拥有对污物极强的抗性.</description>
+    <label>Water-Patterned Gel Floor</label>
+    <description>The rippling pattern of the gel floor, which appears to sway gently in the breeze, offers exceptional resistance to contaminants.</description>
     <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
     <waterDepthShader>Map/WaterDepth</waterDepthShader>
     <edgeType>Water</edgeType>
@@ -173,8 +173,8 @@
   </TerrainDef>
   <TerrainDef ParentName="LingGelFloor">
     <defName>LingGelFloor_Soil</defName>
-    <label>种植凝胶地板</label>
-    <description>经过特殊材料处理的过的凝胶地板,看起来似乎很有活力?不是那么好看,也许可以种点东西,铺设这款地板非常费劲,需要来回的捶打.</description>
+    <label>Growth Gel Floor</label>
+    <description>Gel flooring treated with special materials—does it look kind of lively? It’s not very attractive, but maybe you could grow something on it. Laying this flooring is a real hassle; you have to keep pounding it back and forth.</description>
     <texturePath>Terrain/Surfaces/Ice</texturePath>
     <fertility>2.3</fertility>
     <takeFootprints>True</takeFootprints>
